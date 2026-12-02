@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "标讯雷达｜招标商机发现官"
+display_name_en: "Tender Radar | Opportunity Scout"
+short_description: "按产品、地区和采购需求发现招标候选，默认近30天首页快查，按需续页和核验"
+description: "按企业产品、服务、目标地区和采购需求发现招标商机候选，保留匹配证据和原文入口，区分采购公告、采购意向、定向采购和结果线索。默认全国近30天第1页10条，按需续页、核验资格与截止；分析默认近6个月并披露样本范围。不保证可投或中标，不自动开通监控推送。"
+default_prompt: "使用 $tender-opportunity-discovery-radar 按我的产品、地区和采购需求找招标商机，默认全国近30天第1页10条，给出证据与原文，按需续页核验；分析默认近6个月并说明样本范围。"
+examples_zh:
+  - "我们做数据中心机房建设，帮我找江苏近30天相关招标商机，先看第1页，保留匹配依据和原文链接。"
+  - "找全国近30天医疗设备采购意向，先看第1页，区分前期线索与已开放采购，缺失信息标为待核验。"
+  - "分析广东建筑工程招标商机，未指定时间时看近6个月，说明样本覆盖和金额口径，不把首页样本当全量。"
+examples_en:
+  - "We build data-center facilities. Find related tender opportunities in Jiangsu from the past 30 days, starting with page one and preserving matching evidence and source links."
+  - "Find nationwide medical-equipment procurement intentions from the past 30 days, starting with page one; distinguish early leads from open procurement and flag unverified information."
+  - "Analyze construction tender opportunities in Guangdong, defaulting to the past six calendar months; disclose sample coverage and amount definitions without treating page one as the full market."
+interface:
+  display_name: "标讯雷达｜招标商机发现官"
+  short_description: "按产品、地区和采购需求发现招标候选，默认近30天首页快查，按需续页和核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $tender-opportunity-discovery-radar 按我的产品、地区和采购需求找招标商机，默认全国近30天第1页10条，给出证据与原文，按需续页核验；分析默认近6个月并说明样本范围。"
